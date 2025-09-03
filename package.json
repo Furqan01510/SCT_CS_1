@@ -1,0 +1,13 @@
+{
+  "name": "SCT_CS_1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "./programs/caesarCipher.js",
+  "scripts": {
+    "dev": "node ./programs/caesarCipher.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.11.0"
+}
