@@ -46,10 +46,11 @@ To run the IMDb Clone web application locally, follow these steps:
 
 ## License
 
-The IMDb-CLONE project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Please refer to the LICENSE file for more information.
+The SCT_CS_1 project is licensed under the [MIT License](https://opensource.org/licenses/MIT). Please refer to the LICENSE file for more information.
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Contact
 
 - For any questions or inquiries, please feel free to reach out to the project maintainer at furqan01510@gamil.com
 - You can also find more information on my linkedin website https://www.linkedin.com/in/furqan01510/
+
